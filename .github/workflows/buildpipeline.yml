@@ -21,7 +21,7 @@ jobs:
           distribution: zulu
           java-version: '8.x'
           problem-matcher: true
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '22'
       - name: Install Snyk CLI from NPM
